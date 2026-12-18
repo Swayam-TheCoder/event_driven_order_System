@@ -7,7 +7,8 @@
     "dev": "nodemon src/server.js",
     "start": "node src/server.js",
     "consumer:email": "node src/consumer/email.consumer.js",
-    "consumer:inventory": "node src/consumer/inventory.consumer.js"
+    "consumer:inventory": "node src/consumer/inventory.consumer.js",
+    "consumer:analytics": "node src/consumer/analytics.consumer.js"
   },
   "keywords": [],
   "author": "",
