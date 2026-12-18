@@ -1,12 +1,15 @@
 import express from 'express'
 import dotenv from 'dotenv'
 import kafka, { producer } from './config/kafka.js'
+import orderRoutes from './routes/order.routes.js'
 
 dotenv.config()
 
 const app = express()
 
 app.use(express.json())
+
+app.use("/api/orders", orderRoutes);
 
 const PORT = 5000 || process.env.PORT;
 
